@@ -129,11 +129,12 @@ Doing so, we get our final equation for which we fitted the data to.
 
 
 \section{Methods and materials}
-We conducted this experiment using a PASCO ME-6825 Mini Launcher (PASCO Scientific, Roseville, California) alongside a 16mm stainless steel marble with an average mass of 16.7g across 7 marbles, weighed using a Digital Pro Pocket Scale (Smart Weigh, New York, NY). We used these materials to repeat our methods across three trials. We used a C-clamp to hold the launcher against the table to ensure it did not move much over the course of the experiment.
-Setting this up, we used two meter sticks, one at the standard length of 100cm, and another snapped in half, measuring around 55cm. We lined these up next to each other to measure the distance the marble was shot out of our launcher.
+We conducted this experiment using a PASCO ME-6825 Mini Launcher (PASCO Scientific, Roseville, California) alongside a 16mm stainless steel marble with an average mass of 16.7g across 7 marbles, weighed using a Digital Pro Pocket Scale (Smart Weigh, New York, NY). We used these materials to repeat our methods across three trials. We used a C-clamp to hold the launcher against the table to ensure it did not move over the course of the experiment.
 
-We began each of our three trials by setting our mini launcher to be parallel to the ground, at an angle of 0°. We then inserted the marble into the launcher until it clicked once. We recorded each trial with the webcam of the Lenovo Ideapad 5i (Lenovo, Morrisville, North Carolina) at 30 FPS.
-We would then shoot the marble, having a group member estimate the distance of the shot by recording the length at which the marble fell below the table. Then, using a protractor, we increased the angle by 7.5° and repeated the process again, eventually stopping the trial after 90°.
+Setting this up, we used two meter sticks, one at the standard length of 100cm, and another snapped in half, measuring around 55cm. We lined these up one after the other (starting at the tip of the cannon) to measure the distance the marble was shot out of our launcher.
+
+We began each of our three trials by setting our mini launcher to be parallel to the ground, at an angle of 0°. We then inserted the marble into the launcher until it clicked once. We recorded each trial with the webcam of the Lenovo Ideapad 5i (Lenovo, Morrisville, North Carolina) at 30 FPS. However, the quality of these recordings were too low to be useful to us, so they were never used to collect data.
+Instead, we would have a group member estimate the distance of the shot by recording the length at which the marble fell below the table. Then, using a protractor, we increased the angle by 7.5° and repeated the process again, eventually stopping the trial after 90°.
 
 At a later point in time, we recorded a brief trajectory shot using an Arducam OV9281 1MP USB Camera (Arducam, Nanjing, China) set to 60FPS. We then extracted the frames via ffmpeg(v8.1.2) and superimposed the images via AstroImageJ\cite{Collins:2017:AstroImageJ}.
 
@@ -206,17 +207,24 @@ The super-imposed trajectory of the marble can be found in \cref{fig:trajectory}
 
     
 \section{Discussion}
+
 Our polynomial fit produces an $R^2$ value of 0.8971, which means that our model accounted for 89.71\% of the variation when we model horizontal range as a function of angle.
 This indicates our model fit the data fairly well. The results of our Shapiro-Wilk test also corroborate this: our p-value of 0.06682 is greater than our significance level of $\alpha=0.05$, so we have no reason to reject our null hypothesis that the residuals are normally distributed, indicative of a good model.
 
-Furthermore, our trajectory found in \cref{fig:trajectory} is nothing like what Tartaglia predicted in \cref{fig:tart}. Our trajectory follows a parabolic shape and lacks any circular arc and doesn't fall straight down. As such, we can discredit his second theory.
+Furthermore, our trajectory found in \cref{fig:trajectory} is nothing like what Tartaglia predicted in \cref{fig:tart}. Our trajectory follows a parabolic shape, lacks any circular arc, and doesn't fall straight down. As such, we can discredit his second theory.
 
 Tartaglia also predicted that horizontal range would be maximized at 45°, but our data in \cref{tab:projectile-distance} shows that horizontal range actually reached its maximum at 37.5°. Additionally, there is no obvious symmetry around the angle of maximum range, although this could be due to our lack of proper recording equipment.
 As such, we conclude that Tartaglia's initial claim about the angle of maximum range was wrong, but we can not reliably deny his claim regarding the symmetry of the range.
 
-We encountered a couple human errors as we did our tests and experiments. A major experience with these errors was a mistake we encountered while angling the cannon.
-These measurements caused our own data tables to have a large margin of error as we progressed in our trials. Our cannon was supposed to start at 0°, incrementing by 7.5° for each shot until 90° is reached; however we ended up shortening the increment, and so, when we were intending to be at 90° when we were actually at around 80°.
-To remedy this, we re-did our original trial. This took more time, and in hindsight we should have been more precise with our measurements. We also did not have the greatest tools to record the distance at which the marble fell below the table.
+However, it should be noted that our measurements of range were only estimates that group members observed during the launch, and they could not be verified since the recordings were of extremely poor quality. This most significantly harmed the accuracy and precision of our results.
+
+For instance, row 13 of \cref{tab:projectile-distance} displays a range of only 2 \unit{cm}, which is unlikely to be the true range, but is instead an inaccurate estimate recorded by our group.
+
+
+
+% We encountered a couple human errors as we did our tests and experiments. A major experience with these errors was a mistake we encountered while angling the cannon.
+% These measurements caused our own data tables to have a large margin of error as we progressed in our trials. Our cannon was supposed to start at 0°, incrementing by 7.5° for each shot until 90° is reached; however we ended up shortening the increment, and so, when we were intending to be at 90° when we were actually at around 80°.
+% To remedy this, we re-did our original trial. This took more time, and in hindsight we should have been more precise with our measurements. We also did not have the greatest tools to record the distance at which the marble fell below the table.
 
 Additionally, the camera we used to map the trajectory of the marble (Arducam) had some lens distortion, resulting in a parabolic view of the shot. While we could have accounted for this, we had no need to, as this video was only used to map out the trajectory and not used to extract measurements.
 
