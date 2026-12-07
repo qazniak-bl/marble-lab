@@ -6,6 +6,13 @@
 \label {fig:tart}
 \end {figure}
 \begin {figure}
+\begin {center}
+\includegraphics [width=0.99\textwidth ]{figures/setup.png}
+\end {center}
+\caption {Experimental setup}
+\label {fig:setup}
+\end {figure}
+\begin {figure}
 \centering 
 \includesvg [width=0.99\textwidth ]{figures/Figure_1}
 \caption {Plot of horizontal range vs. degrees}

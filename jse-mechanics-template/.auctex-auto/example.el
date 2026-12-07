@@ -40,6 +40,7 @@
     "eq:horizontal"
     "eq:vertical"
     "eq:model"
+    "fig:setup"
     "tab:projectile-distance"
     "fig:regression"
     "fig:residual"

@@ -1,0 +1,12 @@
+#+title: Revisions
+#+date: <2026-12-04 Fri>
+
+** MAJOR: many comments pointed out a typo in our significance level for our Shapiro-Wilk test; this was immediately changed to reflect the proper intended significance level of 0.05
+** MAJOR: one reviewer mentioned the need to discuss the impact our initial height had on our results and its relation to Tartaglia's theory, which was done
+
+** DONE add setup illustration to clarify experimental setup
+CLOSED: [2026-12-07 Mon 16:32]
+** we also more explicitly identified sources of error in our discussion instead of broadly attributing them to 'human error'
+** one reviewer requested that we explain the purpose of the Shapiro-Wilk test we employed
+*** DONE cite a source for it
+CLOSED: [2026-12-07 Mon 16:32]
